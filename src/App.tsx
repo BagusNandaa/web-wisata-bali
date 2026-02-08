@@ -321,14 +321,12 @@ export default function App() {
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-center">
               <Phone className="mx-auto mb-4" size={32} />
               <h3 className="font-bold text-xl mb-2">Telepon</h3>
-              <p className="text-blue-100">+62 361 123 4567</p>
-              <p className="text-blue-100">+62 812 3456 7890</p>
+              <p className="text-blue-100">+62 81 803 288 594</p>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-center">
               <Mail className="mx-auto mb-4" size={32} />
               <h3 className="font-bold text-xl mb-2">Email</h3>
-              <p className="text-blue-100">info@wisatabali.com</p>
-              <p className="text-blue-100">booking@wisatabali.com</p>
+              <p className="text-blue-100">chantikamaharani833@gmail.com</p>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 text-center">
               <MapPin className="mx-auto mb-4" size={32} />
